@@ -1,0 +1,24 @@
+# Normalizar line endings
+* text=auto
+
+# Python files
+*.py text diff=python
+
+# Binary files
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.dat binary
+*.exe binary
+*.dll binary
+
+# Config files
+*.json text
+*.cfg text
+*.ini text
+*.yml text
+*.yaml text
+
+# Documents
+*.md text
+*.rst text

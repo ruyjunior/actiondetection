@@ -1,0 +1,1 @@
+# Camera component for the application

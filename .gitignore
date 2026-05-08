@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+*.spec
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+*.env
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data (arquivos sensíveis/pessoais)
+data/faces/images/*
+data/faces/profile/*.json
+data/users/*.json
+!data/users/.gitkeep
+
+# Assets
+assets/*.exe
+assets/*.dll
+
+# Logs
+*.log
+logs/
+
+# Config local
+*.local
+
+# Continue (MCP Servers config)
+.continue/
+
+# Backup files
+*_backup.py
+services/*_backup.py
+
+# Face Recognition Models (submódulo ou ignorar)
+face_recognition_models/
